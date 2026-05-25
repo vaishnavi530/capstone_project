@@ -1,0 +1,9 @@
+Executive Summary
+
+This project focuses on analyzing customer churn in a telecom company using data analytics and machine learning techniques. The objective was to identify factors contributing to customer churn and provide actionable recommendations for improving customer retention.
+
+The dataset was cleaned and analyzed using Python libraries such as Pandas, Matplotlib, Seaborn, and Scikit-learn. Exploratory Data Analysis revealed important patterns related to customer tenure, monthly charges, and contract types.
+
+A Logistic Regression model was implemented to predict customer churn behavior. The analysis showed that customers with short contract periods and higher monthly charges are more likely to churn.
+
+Based on the findings, several business recommendations were proposed, including improving customer support, offering loyalty discounts, and targeting high-risk customers with retention strategies.

@@ -1,0 +1,8 @@
+Technical Report
+Introduction
+Business Problem
+Dataset Description
+Data Cleaning Process
+Exploratory Data Analysis
+Statistical Analysis
+Machine Learning Model
